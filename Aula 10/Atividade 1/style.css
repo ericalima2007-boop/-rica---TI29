@@ -1,0 +1,176 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#ffffff;
+    font-family:Georgia, serif;
+}
+
+.catalogo{
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    padding:20px;
+}
+
+.catalogo h1{
+    font-size:60px;
+    color:#111;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:250px;
+    height:375px;
+
+    position:relative;
+    overflow:hidden;
+
+    border-radius:4px;
+
+    cursor:pointer;
+
+    transition:all .35s ease;
+}
+
+.card:hover{
+    transform:scale(1.12);
+    z-index:5;
+}
+
+.cards:hover .card{
+    opacity:.6;
+}
+
+.cards .card:hover{
+    opacity:1;
+}
+
+.card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.card::after{
+    content:"";
+
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:0;
+    height:120px;
+
+    background:linear-gradient(
+        to top,
+        rgba(0,0,0,.45),
+        transparent
+    );
+}
+
+.tag{
+    position:absolute;
+
+    top:10px;
+    left:10px;
+
+    background:#d9d9d9;
+    color:#222;
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-size:14px;
+    font-weight:500;
+
+    z-index:2;
+}
+
+.options{
+    position:absolute;
+
+    top:10px;
+    right:10px;
+
+    width:40px;
+    height:40px;
+
+    border:none;
+    border-radius:50%;
+
+    background:transparent;
+
+    color:#ffffff;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    cursor:pointer;
+
+    z-index:2;
+
+    transition:.3s;
+}
+
+.options:hover{
+    background:rgba(128,128,128,.8);
+}
+
+.options:hover{
+    background:#5f5f5f;
+}
+
+.options i{
+    font-size:18px;
+}
+
+.classificacao{
+    position:absolute;
+
+    right:12px;
+    bottom:12px;
+
+    width:48px;
+    height:48px;
+
+    border-radius:14px;
+
+    color:#fff;
+    font-size:24px;
+    font-weight:bold;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    z-index:2;
+}
+
+.vermelho{
+    background:#FF0000;
+}
+
+.azul{
+    background:#0066CC;
+}
+
+.preto{
+    background:#000000;
+}

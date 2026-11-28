@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f20f0f;
+    font-family: Georgia, serif;
+}
+
+.matches-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+.match-card {
+    width: 380px;
+    background: #f2f2f2;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+.championship {
+    font-size: 2rem;
+    text-align: center;
+    font-weight: 500;
+    color: #111;
+    margin-bottom: 12px;
+}
+
+.match-date {
+    text-align: center;
+    color: #d61c1c;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.teams {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.team {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.team img {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+}
+
+.team span {
+    font-size: 1.8rem;
+    color: #222;
+}
+
+.versus {
+    width: 60px;
+    height: 5px;
+    background: #ef1111;
+    border-radius: 999px;
+}
+
+.btn {
+    width: 100%;
+    height: 52px;
+    border-radius: 6px;
+    margin-top: 18px;
+    font-size: 1.15rem;
+    font-weight: 700;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    position: relative;
+}
+
+.btn svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #d61c1c;
+    border: 2px solid #e5b9b9;
+}
+
+.btn-primary {
+    background: #ef1111;
+    border: none;
+    color: #fff;
+}
+
+.btn-disabled {
+    background: #9e9e9e;
+    border: none;
+    color: #fff;
+    cursor: not-allowed;
+}
+
+.badge {
+    position: absolute;
+    top: -12px;
+    right: 12px;
+
+    background: #ef1111;
+    color: #fff;
+
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
