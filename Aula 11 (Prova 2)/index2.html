@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventário - Jill Valentine</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <nav class="tabs">
+            <a href="index1.html" class="tab"><span>Leon S. Kennedy</span></a>
+            <a href="index2.html" class="tab active"><span>Jill Valentine</span></a>
+        </nav>
+
+        <main class="content">
+
+            <section class="character">
+                <img src="img/jill.png" alt="Jill Valentine">
+            </section>
+
+            <section class="inventory">
+                <h2>Inventário</h2>
+
+                <div class="grid">
+                    <!-- Espaço vazio -->
+                    <div class="slot empty">
+                        <i class="fa-solid fa-plus"></i>
+                        <span>Espaço vazio</span>
+                    </div>
+
+                    <!-- Pistola -->
+                    <div class="slot">
+                        <img src="img/pistola.png" alt="Pistola">
+                        <span class="badge">12</span>
+                    </div>
+
+                    <!-- Caixa de munição -->
+                    <div class="slot">
+                        <img src="img/municao.png" alt="Caixa de munição">
+                        <span class="badge">40</span>
+                    </div>
+
+                    <!-- Faca -->
+                    <div class="slot">
+                        <img src="img/faca.png" alt="Faca">
+                    </div>
+
+                    <!-- Chave (item-chave) -->
+                    <div class="slot">
+                        <img src="img/chave.png" alt="Chave">
+                        <i class="fa-solid fa-square-check key-check"></i>
+                    </div>
+
+                    <!-- Arma equipado -->
+                    <div class="slot">
+                        <span class="equipped">E</span>
+                        <img src="img/arma.png " alt="arma">
+                        <span class="badge">06</span>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+</body>
+
+</html>
